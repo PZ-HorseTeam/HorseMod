@@ -1,8 +1,4 @@
 module HorseMod {
-    imports {
-        Base
-	}
-
 	craftRecipe HorseGlue {
         timedAction = MixingBowl,
         time = 50,

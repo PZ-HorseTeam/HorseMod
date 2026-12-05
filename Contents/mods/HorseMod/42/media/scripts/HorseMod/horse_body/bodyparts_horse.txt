@@ -1,8 +1,4 @@
 module HorseMod {
-    imports {
-        Base
-    }
-
 /* AMERICAN QUARTER PALOMINO */
     item Foal_Head_AmericanQuarterPalomino {
         DisplayCategory = AnimalPart,
