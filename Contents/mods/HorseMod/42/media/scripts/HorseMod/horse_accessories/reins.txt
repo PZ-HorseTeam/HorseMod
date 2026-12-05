@@ -1,8 +1,4 @@
 module HorseMod {
-    imports {
-        Base
-    }
-
 	item HorseReins_Crude {
         DisplayCategory = Accessory,
         Tags = horsemod:horseaccessory,
