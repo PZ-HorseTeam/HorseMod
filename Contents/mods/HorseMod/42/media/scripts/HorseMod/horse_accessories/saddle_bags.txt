@@ -1,7 +1,4 @@
 module HorseMod {
-    imports {
-        Base
-    }
 	/* INVISIBLE CONTAINER ITEM FOR ACCESS FROM THE HORSE */
     item HorseSaddlebagsContainer {
         DisplayCategory = Bag,

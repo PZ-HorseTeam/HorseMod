@@ -1,7 +1,4 @@
 module HorseMod {
-    imports {
-        Base
-    }
 	/* CRUDE */
 	item HorseSaddle_Crude {
         DisplayCategory = Accessory,
