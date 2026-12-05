@@ -101,7 +101,8 @@ end
 
 local UPDATE_RATE = 8
 local TICK_AMOUNT = 0
-local CAN_GET_ANIMALS = getCore():getGameVersion():isGreaterThanOrEqualTo(GameVersion.new(42, 16, ".0"))
+local GAME_VERSION = getCore():getGameVersion()
+local CAN_GET_ANIMALS = GAME_VERSION:getMajor() >= 42 and GAME_VERSION:getMinor() >= 16
 
 ---Retrieve newly loaded horses in the world.
 ---@TODO find a better method of doing this, less costly

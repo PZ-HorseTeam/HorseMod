@@ -8,7 +8,8 @@ local HORSE_TYPES = {
 }
 
 
-local REFLECTION_SUPPORTED = getCore():getGameVersion():isLessThan(GameVersion.new(42, 15, "0"))
+local GAME_VERSION = getCore():getGameVersion()
+local REFLECTION_SUPPORTED = not (GAME_VERSION:getMajor() >= 42 and GAME_VERSION:getMinor() >= 15)
 
 
 local HorseUtils = {}
